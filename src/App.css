@@ -1,0 +1,118 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #C4B5A5;
+    color: #000;
+    transition: background 0.3s, color 0.3s;
+}
+
+
+body.dark {
+    background-color: #1e1e1e;
+    color: #f5f5f5;
+}
+.dark-btn {
+    position: relative;
+    top: 60px;
+    left: 1200px;
+    cursor: pointer;
+    width: 120px;
+    height: 40px;
+    background-color: #FA8305;
+    border : none;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+body.dark .dark-btn {
+    background-color: black;
+    color: white;
+}
+
+ul li {
+    list-style: none;
+}
+
+ul {
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+    position: relative;
+    left: 550px;
+    bottom: 340px;
+}
+
+.Logo {
+    margin-left: 100px;
+}
+
+.title {
+    font-size: 30px;
+    font-weight: bold;
+    margin-left: 100px;
+    margin-top: 83px;
+}
+
+.desc {
+    font-size: 17px;
+    margin-left: 100px;
+    margin-top: 40px;
+}
+
+select {
+    border-radius: 10px;
+    width: 120px;
+    height: 40px;
+    position: relative;
+    left: 1060px;
+    top: 100px;
+    background-color: #fff;
+    color: #000;
+}
+
+body.dark select {
+    background-color: #333;
+    color: #fff;
+}
+
+.more {
+    position: relative;
+    left: 100px;
+    top: 70px;
+    border: none;
+    border-radius: 30px;
+    height: 40px;
+    width: 180px;
+    background-color: #FA8305;
+    color: white;
+    cursor: pointer;
+}
+
+
+body.dark .more {
+    background-color: #ff9f40;
+    color: black;
+}
+
+.lang-ru nav ul {
+    position: relative;
+    bottom: 385px;
+}
+
+.lang-en nav ul {
+    position: relative;
+    bottom: 350px;
+}
+
+.lang-uz nav ul {
+    position: relative;
+    bottom: 370px;
+    left: 510px;
+}
+img{
+    margin-left: 580px;
+    position: absolute;
+    top: 200px;
+}
